@@ -74,7 +74,7 @@ export function ServicesSection({ full = false }: {
       <Arrow />
     </span>
     </span>
-  </a>)}<a href="/#jisha-labo" className="service-card lime service-card-product">
+  </a>)}<a href="https://jisha-labo.vercel.app/" target="_blank" rel="noreferrer" className="service-card lime service-card-product">
     <div className="service-top">
       <span className="service-number">04</span>
       <div className="service-meta"><Icon name="workflow" size={44} /><span className="service-en">OUR PRODUCT</span></div>
@@ -85,7 +85,7 @@ export function ServicesSection({ full = false }: {
     <div className="service-art service-art-apps">
       <ul>{['qr', 'quote-invoice', 'calendar', 'daily-report', 'work-report', 'shifts', 'expenses', 'bulletin'].map(icon => <li key={icon}><img src={`/assets/jisha-labo/icon-${icon}.webp`} width="64" height="64" alt="" loading="lazy" /></li>)}</ul>
     </div>
-    <span className="service-link">詳しく見る <span className="circle-arrow">
+    <span className="service-link">サービスサイトを見る <span className="circle-arrow">
       <Arrow />
     </span>
     </span>
