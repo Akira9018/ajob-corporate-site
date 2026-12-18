@@ -74,13 +74,22 @@ export function ServicesSection({ full = false }: {
       <Arrow />
     </span>
     </span>
-  </a>)}</div>
-    <a className="service-product" href="/#jisha-labo">
-      <span className="service-product-label">自社サービス</span>
-      <strong>ジシャLABO</strong>
-      <span className="service-product-text">必要な業務アプリだけを選んで使える、AJOBの自社サービスです。</span>
-      <span className="service-product-link">見てみる <Arrow diagonal={false} /></span>
-    </a>
+  </a>)}<a href="/#jisha-labo" className="service-card lime service-card-product">
+    <div className="service-top">
+      <span className="service-number">04</span>
+      <div className="service-meta"><Icon name="workflow" size={44} /><span className="service-en">OUR PRODUCT</span></div>
+    </div>
+    <h3><Marker>ジシャLABO</Marker></h3>
+    <p className="service-headline">会社の業務アプリを、ひとつの場所に。</p>
+    <p className="service-description">見積・請求書、日報、シフト表、社内掲示板など。必要なアプリだけを選んで使える、AJOBの自社サービスです。無料から始められます。</p>
+    <div className="service-art service-art-apps">
+      <ul>{['qr', 'quote-invoice', 'calendar', 'daily-report', 'work-report', 'shifts', 'expenses', 'bulletin'].map(icon => <li key={icon}><img src={`/assets/jisha-labo/icon-${icon}.webp`} width="64" height="64" alt="" loading="lazy" /></li>)}</ul>
+    </div>
+    <span className="service-link">詳しく見る <span className="circle-arrow">
+      <Arrow />
+    </span>
+    </span>
+  </a></div>
   </section>;
 }
 export { default as ProjectsSection } from './ProjectsSection';

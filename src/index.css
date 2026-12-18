@@ -3162,14 +3162,20 @@ main { overflow-x: clip; }
 .jl-bridge { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 26px 0 0; font-size: 16px; font-weight: 700; line-height: 1.7; text-align: center; }
 .jl-bridge-arrow { font-size: 20px; color: var(--purple); }
 @media (max-width: 900px) { .jl-worries h2 { gap: 8px; margin-bottom: 16px; font-size: clamp(17px, 4.7vw, 24px); } .jl-worries h2>span { min-width: 0; } .jl-worries ul { grid-template-columns: minmax(0, 1fr); gap: 10px; } .jl-worries li { padding: 18px 16px 16px; } .jl-worry-art { width: 76px; height: 76px; margin-bottom: 10px; } .jl-worry-art svg { width: 50px; height: 50px; } .jl-worries li strong { margin: 8px 0 4px; font-size: 16px; } .jl-bridge { margin-top: 18px; font-size: 14px; } }
-/* 事業紹介の下に置く、自社サービス（ジシャLABO）への帯 */
-.service-product { display: flex; align-items: center; gap: 18px; margin-top: 34px; padding: 18px 26px; border: 1px solid var(--line); background: #fff; transition: background .25s, transform .25s; }
-.service-product:hover { background: var(--lavender); transform: translateY(-2px); }
-.service-product-label { flex: none; padding: 4px 12px; background: var(--ink); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .1em; }
-.service-product strong { flex: none; font-size: 20px; font-weight: 800; }
-.service-product-text { flex: 1; font-size: 14px; line-height: 1.7; }
-.service-product-link { flex: none; font-size: 13px; font-weight: 700; }
-@media (max-width: 700px) { .service-product { flex-wrap: wrap; gap: 8px 12px; padding: 16px 18px; } .service-product-text { flex-basis: 100%; } }
+/* 事業カードの4枚目（自社サービス ジシャLABO）。4枚並びは広い画面だけ、中間は2列 */
+.lime { background: var(--lime); }
+.lime .service-number { color: #6f7d2c; }
+.service-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.service-card { padding-inline: 24px; }
+.service-card h3 { font-size: 25px; }
+.service-description { min-height: 115px; }
+.service-card:nth-child(4) { transform: rotate(-1.4deg); margin-top: 30px; }
+.service-card:nth-child(4):hover { transform: translateY(-10px); }
+.service-art-apps ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: calc(100% - 34px); margin: 0; padding: 0; list-style: none; }
+.service-art-apps li { display: grid; place-items: center; aspect-ratio: 1; background: #fff; border-radius: 10px; box-shadow: 0 6px 14px #20211f12; }
+.service-art-apps li img { width: 58%; height: 58%; object-fit: contain; }
+@media (max-width: 1250px) and (min-width: 701px) { .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 860px; margin-inline: auto; } .service-card { min-height: 560px; } .service-description { min-height: 70px; } }
+@media (max-width: 700px) { .service-grid { grid-template-columns: 1fr; gap: 25px; } .service-card { padding-inline: 26px; } .service-description { min-height: 0; } .service-card:nth-child(4) { transform: rotate(.9deg); margin: 0; } .service-card:nth-child(4):hover { transform: translateY(-3px); } .service-art-apps { height: auto; padding-block: 18px; } }
 /* メインビジュアルの肩書き（日本語）。英字用の広い字間を詰め、スマホでも読める大きさにする */
 .hero-impact .hero-kicker { font-size: 13px; letter-spacing: .08em; }
 @media (max-width: 700px) { .hero-impact .hero-kicker { font-size: 12px; } }
