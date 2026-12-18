@@ -3105,7 +3105,7 @@ main { overflow-x: clip; }
 .jl-stage { position: relative; aspect-ratio: 1312 / 490; container-type: inline-size; }
 .jl-stage img { position: absolute; }
 .jl-character { left: 0; top: 0; width: 40.17%; }
-.jl-wordmark { left: 42.3%; top: 1.22%; width: 24.54%; z-index: 2; }
+.jl-wordmark { left: 42%; top: 2%; width: 23%; z-index: 2; }
 .jl-bubble { left: 31.55%; top: 5.1%; width: 67.38%; z-index: 1; }
 .jl-copy { position: absolute; left: 37%; top: 72%; right: 1%; }
 .jl-copy h2 { margin: 0; font-size: 3.6cqw; font-weight: 900; line-height: 1.4; letter-spacing: .02em; white-space: nowrap; }
@@ -3143,17 +3143,25 @@ main { overflow-x: clip; }
   .jl-panel, .jl-cta::after { border-radius: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .jl-panel { transition: none; } .jl-panel:hover { transform: none; } }
-.jl-worries { max-width: 1000px; margin: 0 auto 26px; }
-.jl-worries h2 { margin: 0 0 22px; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.5; }
+.jl-worries { max-width: 1000px; margin: 0 auto 26px; text-align: center; }
+.jl-worries h2 { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 0 0 26px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.4; }
+.jl-worries h2 svg { flex: none; width: 1.9em; height: 1.9em; }
+.jl-worries h2 span span { display: inline-block; }
+.jl-worries h2 em { font-style: normal; font-size: 1.55em; color: #7b22c3; margin-inline: .06em; line-height: 1; }
 .jl-worries ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
-.jl-worries li { padding: 22px 22px 20px; background: #fff; border: 1px solid var(--line); }
-.jl-worries li>span { display: inline-block; padding: 3px 11px; background: var(--lavender); font-size: 11px; font-weight: 700; letter-spacing: .08em; }
+.jl-worries li { display: flex; flex-direction: column; align-items: center; padding: 26px 20px 24px; background: #fff; border: 1px solid var(--line); border-radius: 18px; }
+.jl-worry-art { display: grid; place-items: center; width: 104px; height: 104px; margin-bottom: 14px; border-radius: 50%; }
+.jl-worry-art.lavender { background: var(--lavender); }
+.jl-worry-art.mint { background: var(--mint); }
+.jl-worry-art.peach { background: var(--peach); }
+.jl-worry-art svg { width: 68px; height: 68px; }
+.jl-worries li>span { display: inline-block; padding: 3px 14px; border: 1px solid var(--ink); border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .08em; line-height: 1.6; }
 .jl-worries li strong { display: block; margin: 12px 0 8px; font-size: 17px; font-weight: 800; line-height: 1.6; }
-.jl-worries li p { margin: 0; font-size: 14px; line-height: 1.8; color: #50544c; }
-.jl-bridge { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 26px 0 0; font-size: 16px; font-weight: 700; line-height: 1.7; text-align: center; }
+.jl-worries li p { margin: 0; font-size: 14px; line-height: 1.8; color: #50544c; text-wrap: balance; }
 .jl-worries strong span, .jl-bridge span span { display: inline-block; }
+.jl-bridge { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 26px 0 0; font-size: 16px; font-weight: 700; line-height: 1.7; text-align: center; }
 .jl-bridge-arrow { font-size: 20px; color: var(--purple); }
-@media (max-width: 900px) { .jl-worries ul { grid-template-columns: minmax(0, 1fr); gap: 10px; } .jl-worries li { padding: 16px 18px; } .jl-worries li strong { margin: 8px 0 4px; font-size: 16px; } .jl-bridge { margin-top: 18px; font-size: 14px; } }
+@media (max-width: 900px) { .jl-worries h2 { gap: 8px; margin-bottom: 16px; font-size: clamp(17px, 4.7vw, 24px); } .jl-worries h2>span { min-width: 0; } .jl-worries ul { grid-template-columns: minmax(0, 1fr); gap: 10px; } .jl-worries li { padding: 18px 16px 16px; } .jl-worry-art { width: 76px; height: 76px; margin-bottom: 10px; } .jl-worry-art svg { width: 50px; height: 50px; } .jl-worries li strong { margin: 8px 0 4px; font-size: 16px; } .jl-bridge { margin-top: 18px; font-size: 14px; } }
 /* 事業紹介の下に置く、自社サービス（ジシャLABO）への帯 */
 .service-product { display: flex; align-items: center; gap: 18px; margin-top: 34px; padding: 18px 26px; border: 1px solid var(--line); background: #fff; transition: background .25s, transform .25s; }
 .service-product:hover { background: var(--lavender); transform: translateY(-2px); }
