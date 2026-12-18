@@ -11,9 +11,9 @@ export function Hero() {
     <section className="hero hero-impact wrap">
       <span className="hero-outline-word" aria-hidden="true">MAKE IT</span>
       <div className="hero-copy">
-        <p className="hero-kicker">THINK. BUILD. IMPROVE.</p>
+        <p className="hero-kicker">中小企業のAI活用と、業務システムの開発</p>
         <h1 aria-label="アイデアに、実行力を。"><span className="hero-idea-spark" aria-hidden="true">✦</span>{['アイデアに、', '実行力を。'].map((line, row) => <span className={`hero-title-mask hero-title-row-${row}`} aria-hidden="true" key={line}><span>{Array.from(line).map((character, index) => <span className="hero-glyph" key={index} style={{ '--glyph-order': index + row * 6, '--glyph-accent': ['#8b74c9', '#4f9c7c', '#d98b5e'][index % 3] } as CSSProperties}><span className="hero-glyph-ink">{character}</span></span>)}</span></span>)}</h1>
-        <p className="hero-lead">AIの相談から、仕組みの開発まで。<br />会社の「次」を、一緒につくる。</p>
+        <p className="hero-lead">AI顧問、LINE連携アプリ、業務アプリの開発。<br />相談から、つくって育てるところまで一緒に進めます。</p>
         <div className="hero-actions">
           <LinkButton href="/about/">AJOBについて</LinkButton>
           <LinkButton href="/contact/" light>無料で相談する</LinkButton>
@@ -60,7 +60,7 @@ export function ServicesSection({ full = false }: {
       <Eyebrow en="OUR BUSINESS">事業紹介</Eyebrow>
       <AnimatedHeading lines={['実行力を、', 'いろいろなかたちで。']} />
     </div>
-    <p>相談から、日々の業務、地域の集客まで。<br />三つの事業で、会社の次の一歩を支えます。</p>
+    <p>相談から、日々の業務、地域の集客まで。<br />三つの事業と自社サービスで、会社の次の一歩を支えます。</p>
   </div>}<div className="service-grid">{services.map(s => <a href={`/services/${s.slug}/`} className={`service-card ${s.color}`} key={s.slug}>
     <div className="service-top">
       <span className="service-number">{s.number}</span>
@@ -75,11 +75,21 @@ export function ServicesSection({ full = false }: {
     </span>
     </span>
   </a>)}</div>
+    <a className="service-product" href="/#jisha-labo">
+      <span className="service-product-label">自社サービス</span>
+      <strong>ジシャLABO</strong>
+      <span className="service-product-text">必要な業務アプリだけを選んで使える、AJOBの自社サービスです。</span>
+      <span className="service-product-link">見てみる <Arrow diagonal={false} /></span>
+    </a>
   </section>;
 }
 export { default as ProjectsSection } from './ProjectsSection';
-export function ArticleCards() {
-  return <div className="article-grid">{articles.map(a => <a className="article-card" href={`/journal/${a.slug}/`} key={a.slug}>
+export function ArticleCards({ limit }: {
+  limit?: number;
+}) {
+  // 管理画面から追加したコラム（新しい順）が先、固定の3本が後。トップでは先頭の limit 件だけ出す。
+  const list = limit ? [...articles.slice(3), ...articles.slice(0, 3)].slice(0, limit) : articles;
+  return <div className="article-grid">{list.map(a => <a className="article-card" href={`/journal/${a.slug}/`} key={a.slug}>
     <div className={`article-cover ${a.color}`} aria-hidden="true">
       <span className="cover-label">AJOB JOURNAL — {a.number}</span>
       <span className="cover-word">{a.category === 'AI活用' ? 'THINK' : a.category === '業務改善' ? 'CONNECT' : 'TOGETHER'}<br />
@@ -100,10 +110,10 @@ export function JournalSection() {
         <Eyebrow en="JOURNAL">コラム</Eyebrow>
         <AnimatedHeading lines={['仕事の「これから」を、', '少しずつ。']} />
       </div>
-      <a className="text-link" href="/journal/">コラム一覧 <Arrow />
+      <a className="text-link" href="/journal/">コラム一覧（全{articles.length}件） <Arrow />
       </a>
     </div>
-    <ArticleCards />
+    <ArticleCards limit={3} />
   </section>;
 }
 export function MessageSection() {

@@ -69,7 +69,7 @@ export function AboutPage() {
     <MessageSection />
     <div className="wrap about-context narrow section-space">
       <h2><Marker>相談の先に、実装がある。</Marker></h2>
-      <p>AI顧問、LINE連携アプリ、地域ポータルを三つの柱に、Webサイト・LPや業務システムの開発、医療法人への顧問支援にも取り組んでいます。</p>
+      <p>AI顧問、LINE連携アプリ、地域ポータルを三つの柱に、自社サービス「ジシャLABO」の運営、Webサイト・LPや業務システムの開発、医療法人への顧問支援にも取り組んでいます。</p>
       <p>代表が事業と開発に向き合い、必要に応じて外部のパートナーと連携します。会社ごとの課題を理解し、無理なく進められる範囲を一緒に決めることを大切にしています。</p>
       <LinkButton href="/services/">三つの事業を見る</LinkButton>
     </div>
@@ -152,7 +152,7 @@ export function CompanyPage() {
     <Breadcrumb items={[["会社情報"]]} />
     <PageIntro en="COMPANY" title="AJOB合同会社" text="会社のそばに、つくれるパートナーを。" />
     <div className="wrap company-detail">
-      <dl>{[['会社名', company.name], ['設立', company.established], ['代表者', `代表社員 ${company.representative}`], ['所在地', company.address], ['事業内容', 'AI顧問、LINE連携アプリ、地域ポータル、Webサイト・LP制作、業務システム開発、医療法人への顧問支援']].map(([k, v]) => <div key={k}>
+      <dl>{[['会社名', company.name], ['設立', company.established], ['代表者', `代表社員 ${company.representative}`], ['所在地', company.address], ['事業内容', 'AI顧問、LINE連携アプリ、地域ポータル、業務アプリ「ジシャLABO」の開発・運営、Webサイト・LP制作、業務システム開発、医療法人への顧問支援']].map(([k, v]) => <div key={k}>
         <dt>{k}</dt>
         <dd>{v}</dd>
       </div>)}</dl>

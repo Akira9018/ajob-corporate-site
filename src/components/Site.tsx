@@ -65,7 +65,7 @@ export function Footer() {
           <a href="/privacy/">プライバシーポリシー</a>
         </div>
         <div>
-          <a href="/services/">事業紹介</a>{services.map(s => <a className="footer-sub" href={`/services/${s.slug}/`} key={s.slug}>{s.title}</a>)}</div>
+          <a href="/services/">事業紹介</a>{services.map(s => <a className="footer-sub" href={`/services/${s.slug}/`} key={s.slug}>{s.title}</a>)}<a className="footer-sub" href="/#jisha-labo">ジシャLABO（自社サービス）</a></div>
         <div>
           <a href="/projects/">取り組み</a>
           <a href="/journal/">コラム</a>

@@ -70,7 +70,7 @@ const staticArticles = [
 ];
 // 管理画面 (ajob-portal) で公開したコラムを既存3本の後ろに続ける
 export const articles: JournalArticle[] = [...staticArticles, ...platformArticles(staticArticles.length + 1)];
-export const nav = [['私たちについて', '/about/'], ['事業紹介', '/services/'], ['取り組み', '/projects/'], ['コラム', '/journal/'], ['会社情報', '/company/']];
+export const nav = [['私たちについて', '/about/'], ['事業紹介', '/services/'], ['ジシャLABO', '/#jisha-labo'], ['取り組み', '/projects/'], ['コラム', '/journal/'], ['会社情報', '/company/']];
 export const routes = ['/', '/about/', '/services/', ...services.map(s => `/services/${s.slug}/`), '/projects/', '/journal/', ...articles.map(a => `/journal/${a.slug}/`), '/company/', '/contact/', '/privacy/'];
 export function pageMeta(path: string) {
   const s = services.find(s => path === `/services/${s.slug}/`);
