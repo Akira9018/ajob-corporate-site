@@ -3121,7 +3121,7 @@ main { overflow-x: clip; }
 .jl-apps li span { font-size: clamp(11px, 1.3vw, 16px); line-height: 1.6; }
 .jl-cta { display: flex; align-items: center; justify-content: center; width: min(100%, 580px); min-height: 68px; margin: 26px auto 0; padding: 12px 24px; background: var(--jl-lime); border-radius: 999px; font-size: clamp(17px, 2.2vw, 28px); font-weight: 900; letter-spacing: .04em; line-height: 1.4; }
 .jl-cta-arrow { margin-left: .5em; }
-.jl-cta::after { content: ''; position: absolute; inset: 0; border-radius: 28px; }
+.jl-cta::after { content: ''; position: absolute; inset: 0; z-index: 3; border-radius: 28px; }
 .jl-cta:focus-visible { outline: none; }
 .jl-cta:focus-visible::after { outline: 3px solid #8067c4; outline-offset: -3px; }
 @media (max-width: 900px) {
