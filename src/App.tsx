@@ -32,9 +32,9 @@ export default function App({ path = '/' }: {
   if (path === '/')
     page = <>
       <Hero />
+      <JishaLaboBanner />
       <AboutSection />
       <ServicesSection />
-      <JishaLaboBanner />
       <ProjectsSection />
       <JournalSection />
       <MessageSection />
