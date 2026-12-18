@@ -15,9 +15,25 @@ const apps: [string, string, number, number][] = [
   ['bulletin', '社内掲示板', 145, 116],
 ];
 
+// バナーの前に置く「よくある悩み」。乗り換え・統一・新規導入の3つの入口。
+const worries: [string, string[], string][] = [
+  ['乗り換え', ['毎月の利用料が、', 'サービスの数だけ増えていく。'], '勤怠、請求書、日報。別々に契約している月額を、そろそろ見直したい。'],
+  ['まとめたい', ['アプリごとに、', 'ログインも画面もばらばら。'], 'どこに何があるのか分かりにくく、社内でなかなか使われない。'],
+  ['はじめて', ['紙とExcelのまま。でも、', '費用をかけて失敗したくない。'], 'まずは無料で、必要なものだけ試してみたい。'],
+];
+
 export default function JishaLaboBanner() {
   return <section id="jisha-labo" className="jl-section wrap reveal" aria-labelledby="jl-heading">
     <Eyebrow en="OUR PRODUCT">自社サービス</Eyebrow>
+    <div className="jl-worries">
+      <h2>こんなお悩み、ありませんか。</h2>
+      <ul>{worries.map(([tag, title, text]) => <li key={tag}>
+        <span>{tag}</span>
+        <strong>{title.map(part => <span key={part}>{part}</span>)}</strong>
+        <p>{text}</p>
+      </li>)}</ul>
+      <p className="jl-bridge"><span><span>業務アプリをひとつの場所にまとめて、</span><span>無料から始められます。</span></span><span className="jl-bridge-arrow" aria-hidden="true">↓</span></p>
+    </div>
     <div className="jl-panel">
       <div className="jl-stage">
         <img className="jl-character" src="/assets/jisha-labo/character.webp" width="527" height="486" alt="" loading="lazy" />
