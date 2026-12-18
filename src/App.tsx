@@ -3,6 +3,7 @@ import MotionBackdrop from './components/MotionBackdrop';
 import { articles, services } from './content';
 import { Header, Footer, ContactBanner } from './components/Site';
 import { Hero, AboutSection, ServicesSection, ProjectsSection, JournalSection, MessageSection, CompanySection } from './components/HomeSections';
+import JishaLaboBanner from './components/JishaLaboBanner';
 import { AboutPage, ArticlePage, CompanyPage, ContactPage, JournalPage, NotFoundPage, PrivacyPage, ProjectsPage, ServicePage, ServicesPage } from './components/DetailPages';
 export default function App({ path = '/' }: {
   path?: string;
@@ -33,6 +34,7 @@ export default function App({ path = '/' }: {
       <Hero />
       <AboutSection />
       <ServicesSection />
+      <JishaLaboBanner />
       <ProjectsSection />
       <JournalSection />
       <MessageSection />

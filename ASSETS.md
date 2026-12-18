@@ -24,3 +24,7 @@ Ten original 64×64 SVG icons live in `public/assets/icons/`: idea, ai-advisory,
 `BrandMark.tsx` uses CSS overflow/positioning to crop transparent padding, preserving proportions and all original pixels. Horizontal crop viewport: (54, 855, 1848, 313); symbol: (361, 470, 1234, 1130). Each includes 10px of safety padding around the nontransparent bounds. `manifest.json` records hashes and crop coordinates. The favicon is an SVG viewport wrapper embedding the original symbol PNG, not a new drawing.
 
 Header and homepage company information use the horizontal logo. At widths of 1000px or less, the header uses the symbol; the footer also uses the symbol. All are on light backgrounds. Review proofs are `review/brand-catalog.html` and `review/brand-catalog.png`.
+
+## ジシャLABO 漫画バナー
+
+`public/assets/jisha-labo/` は、トップページの誘導セクション（`JishaLaboBanner.tsx`）で使う素材。2026-12-18 にあきらさんから受け取った「ジシャLABO_漫画バナー素材一式.zip」の透過PNG（人物・吹き出し・ロゴ・アイコン8種）を、絵を変えずに WebP へ変換したもの。人物・吹き出し・ロゴの重ね位置は、元の完成画像（1312×490）での座標を割合に直して CSS に書いてある。見出し・説明・アプリ名・ボタンは画像ではなくテキスト。
