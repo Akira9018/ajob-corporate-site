@@ -1,9 +1,9 @@
 import { Eyebrow } from './Site';
 
-// 自社サービス「ジシャLABO」への誘導セクション。バナー全体が1つのリンクになる（.jl-cta::after が全面を覆う）。
-const url = 'https://jisha-labo.vercel.app/';
+// 自社サービス「カイシャバコ」への誘導セクション。バナー全体が1つのリンクになる（.jl-cta::after が全面を覆う）。
+const url = 'https://kaishabako.com/';
 
-// アプリ名はジシャLABO本体の表記に合わせる。
+// アプリ名はカイシャバコ本体の表記に合わせる。
 const apps: [string, string, number, number][] = [
   ['qr', 'QRコード', 117, 112],
   ['quote-invoice', '見積・請求書', 103, 116],
@@ -59,7 +59,7 @@ function WorryArt({ name }: { name: WorryIcon | 'worry' }) {
 }
 
 export default function JishaLaboBanner() {
-  return <section id="jisha-labo" className="jl-section wrap reveal" aria-labelledby="jl-heading">
+  return <section id="kaishabako" className="jl-section wrap reveal" aria-labelledby="jl-heading">
     <Eyebrow en="OUR PRODUCT">自社サービス</Eyebrow>
     <div className="jl-worries">
       <h2><WorryArt name="worry" /><span>こんな<em>お悩み</em>、<span>ありませんか。</span></span></h2>
@@ -74,7 +74,7 @@ export default function JishaLaboBanner() {
     <div className="jl-panel">
       <div className="jl-stage">
         <img className="jl-character" src="/assets/jisha-labo/character.webp" width="527" height="486" alt="" loading="lazy" />
-        <img className="jl-wordmark" src="/assets/jisha-labo/logo.webp" width="741" height="160" alt="ジシャLABO" loading="lazy" />
+        <img className="jl-wordmark" src="/assets/jisha-labo/logo.webp" width="905" height="188" alt="カイシャバコ" loading="lazy" />
         <img className="jl-bubble" src="/assets/jisha-labo/bubble.webp" width="884" height="333" alt="えーーーっ！これ、無料なの!?" loading="lazy" />
         <div className="jl-copy">
           <h2 id="jl-heading"><span>会社の業務アプリを、</span><span><em>ひとつの場所</em>に。</span></h2>
@@ -87,7 +87,7 @@ export default function JishaLaboBanner() {
           <img src={`/assets/jisha-labo/icon-${icon}.webp`} width={w} height={h} alt="" loading="lazy" />
           <strong>{name}</strong>
         </li>)}</ul>
-        <a className="jl-cta" href={url} target="_blank" rel="noreferrer">無料アプリを見てみる<span className="sr-only">（ジシャLABOを別タブで開く）</span><span className="jl-cta-arrow" aria-hidden="true">→</span></a>
+        <a className="jl-cta" href={url} target="_blank" rel="noreferrer">無料アプリを見てみる<span className="sr-only">（カイシャバコを別タブで開く）</span><span className="jl-cta-arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>;

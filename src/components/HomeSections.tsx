@@ -74,12 +74,12 @@ export function ServicesSection({ full = false }: {
       <Arrow />
     </span>
     </span>
-  </a>)}<a href="https://jisha-labo.vercel.app/" target="_blank" rel="noreferrer" className="service-card lime service-card-product">
+  </a>)}<a href="https://kaishabako.com/" target="_blank" rel="noreferrer" className="service-card lime service-card-product">
     <div className="service-top">
       <span className="service-number">04</span>
       <div className="service-meta"><Icon name="workflow" size={44} /><span className="service-en">OUR PRODUCT</span></div>
     </div>
-    <h3><Marker>ジシャLABO</Marker></h3>
+    <h3><Marker>カイシャバコ</Marker></h3>
     <p className="service-headline">会社の業務アプリを、ひとつの場所に。</p>
     <p className="service-description">見積・請求書、日報、シフト表、社内掲示板など。必要なアプリだけを選んで使える、AJOBの自社サービスです。無料から始められます。</p>
     <div className="service-art service-art-apps">

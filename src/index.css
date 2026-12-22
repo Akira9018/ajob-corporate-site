@@ -3097,7 +3097,7 @@ main { overflow-x: clip; }
 .demo-caption a { font-weight: 700; color: #20211f; text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 700px) { .service-art-phone, .service-card .service-art-phone { height: 230px; max-height: 230px; } .demo-frame { transform: scale(.92); margin-bottom: -66px; } }
 
-/* ジシャLABO 誘導セクション（漫画バナー）。人物・吹き出し・ロゴの配置は元画像 1312×490 の座標を割合に直したもの。 */
+/* カイシャバコ 誘導セクション（漫画バナー）。人物・吹き出し・ロゴの配置は元画像 1312×490 の座標を割合に直したもの。 */
 .jl-section { --jl-ink: #25102d; padding-block: 56px 0; }
 .jl-section .eyebrow { max-width: 1000px; margin: 0 auto 18px; }
 .jl-panel { position: relative; max-width: 1000px; margin-inline: auto; background: #f6f3fc; border-radius: 24px; overflow: hidden; color: var(--jl-ink); transition: box-shadow .25s, transform .25s; }
@@ -3162,7 +3162,7 @@ main { overflow-x: clip; }
 .jl-bridge { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 26px 0 0; font-size: 16px; font-weight: 700; line-height: 1.7; text-align: center; }
 .jl-bridge-arrow { font-size: 20px; color: var(--purple); }
 @media (max-width: 900px) { .jl-worries h2 { gap: 8px; margin-bottom: 16px; font-size: clamp(17px, 4.7vw, 24px); } .jl-worries h2>span { min-width: 0; } .jl-worries ul { grid-template-columns: minmax(0, 1fr); gap: 10px; } .jl-worries li { padding: 18px 16px 16px; } .jl-worry-art { width: 76px; height: 76px; margin-bottom: 10px; } .jl-worry-art svg { width: 50px; height: 50px; } .jl-worries li strong { margin: 8px 0 4px; font-size: 16px; } .jl-bridge { margin-top: 18px; font-size: 14px; } }
-/* 事業カードの4枚目（自社サービス ジシャLABO）。4枚並びは広い画面だけ、中間は2列 */
+/* 事業カードの4枚目（自社サービス カイシャバコ）。4枚並びは広い画面だけ、中間は2列 */
 .lime { background: var(--lime); }
 .lime .service-number { color: #6f7d2c; }
 .service-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }

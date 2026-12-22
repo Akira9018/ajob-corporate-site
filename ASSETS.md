@@ -25,8 +25,8 @@ Ten original 64×64 SVG icons live in `public/assets/icons/`: idea, ai-advisory,
 
 Header and homepage company information use the horizontal logo. At widths of 1000px or less, the header uses the symbol; the footer also uses the symbol. All are on light backgrounds. Review proofs are `review/brand-catalog.html` and `review/brand-catalog.png`.
 
-## ジシャLABO 漫画バナー
+## カイシャバコ（旧ジシャLABO）漫画バナー
 
 `public/assets/jisha-labo/` は、トップページの誘導セクション（`JishaLaboBanner.tsx`）で使う素材。2026-12-18 にあきらさんから受け取った「ジシャLABO_漫画バナー素材一式.zip」の透過PNG（人物・吹き出し・ロゴ・アイコン8種）を、絵を変えずに WebP へ変換したもの。人物・吹き出し・ロゴの重ね位置は、元の完成画像（1312×490）での座標を割合に直して CSS に書いてある。見出し・説明・アプリ名・ボタンは画像ではなくテキスト。
 
-バナー内のロゴは、ジシャLABO本体の正式ロゴ（`jisha-labo/public/logo.png`）を WebP にした `logo.webp`。漫画素材に含まれていた作中ロゴ（wordmark）は使っていない。「こんなお悩み」の絵4つは `JishaLaboBanner.tsx` 内の SVG で、HPのアイコンと同じ線と色で描いたもの。
+バナー内のロゴは、カイシャバコ本体の正式ロゴ（`jisha-labo/public/logo.png`）を WebP にした `logo.webp`（2026-12-20 の改名に合わせて 2026-12-22 に差し替え。フォルダ名 `jisha-labo` は識別子としてそのまま）。漫画素材に含まれていた作中ロゴ（wordmark）は使っていない。「こんなお悩み」の絵4つは `JishaLaboBanner.tsx` 内の SVG で、HPのアイコンと同じ線と色で描いたもの。
