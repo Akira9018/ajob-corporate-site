@@ -1400,6 +1400,63 @@ dd {
 .article-sources .arrow {
   font-size: 14px;
 }
+.article-like {
+  margin: 55px 0 0;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.article-like p {
+  margin: 0 0 14px;
+  font-size: 14px;
+}
+.like-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color .2s, transform .2s;
+}
+.like-button:hover:not(:disabled) {
+  background: var(--lavender);
+  transform: translateY(-1px);
+}
+.like-button:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 3px;
+}
+.like-button:disabled {
+  cursor: wait;
+  opacity: .6;
+}
+.like-button.liked {
+  background: var(--lavender);
+  border-color: var(--purple);
+}
+.like-heart {
+  font-size: 18px;
+  line-height: 1;
+  color: var(--purple);
+}
+.like-count {
+  padding-left: 10px;
+  border-left: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+.article-like .like-error {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: #a4332b;
+}
 .article-related {
   background: var(--mint);
   padding: 30px;

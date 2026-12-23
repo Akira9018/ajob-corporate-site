@@ -2,6 +2,7 @@ import Marker from './Marker';
 import Icon from './Icon';
 import { serviceIcons, articleIcons, processIcons, articleSectionIcons } from '../iconMap';
 import { articles, company, services } from '../content';
+import LikeButton from './LikeButton';
 import { AboutSection, ArticleCards, MessageSection, ProjectsSection, ServicesSection } from './HomeSections';
 import Contact from './Contact';
 import { Arrow, Breadcrumb, Eyebrow, LineDiagram, LinkButton, PageIntro } from './Site';
@@ -136,7 +137,8 @@ export function ArticlePage({ slug }: {
           <h2 className="article-section-heading"><Marker><Icon name={articleSectionIcons[i % articleSectionIcons.length]} size={30} /><span>{s.title}</span></Marker></h2>{s.paragraphs.map(p => <p key={p}>{p}</p>)}</section>)}{'sources' in article && article.sources && <aside className="article-sources">
             <h2><Marker>参考資料</Marker></h2>{article.sources.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer">{s.title} <span className="sr-only">（別タブ）</span>
               <Arrow />
-            </a>)}</aside>}<aside className="article-related">
+            </a>)}</aside>}<LikeButton slug={article.slug} />
+        <aside className="article-related">
           <Eyebrow en="RELATED SERVICE">関連する事業</Eyebrow>
           <h2><Marker>{services.find(s => s.slug === article.service)!.title}</Marker></h2>
           <a className="text-link" href={`/services/${article.service}/`}>支援内容を詳しく見る <Arrow />
@@ -184,6 +186,8 @@ export function PrivacyPage() {
       <p>サイトの配信にはVercel、文字の表示にはGoogle Fontsを利用します。閲覧時にブラウザからこれらのサービスへの通信が発生します。</p>
       <h2><Marker>アクセス解析</Marker></h2>
       <p>サイトの改善のため、Vercel Web AnalyticsとGoogle アナリティクス（GA4）でアクセス状況を計測します。閲覧したページ、流入元、利用端末などの統計情報を扱い、個人を特定する目的では利用しません。Google アナリティクスの取り扱いは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noreferrer">Googleの説明ページ（別タブ）</a>をご確認ください。</p>
+      <h2><Marker>コラムの「いいね」</Marker></h2>
+      <p>コラムの「いいね」を押すと、同じブラウザから重ねて数えないための識別子（このサイトが作る乱数）と、押した記事が、当社のデータベース（Supabase）に保存されます。識別子はお使いのブラウザにも保存されます。氏名やメールアドレスなど、個人を特定する情報は含みません。</p>
       <h2><Marker>情報の管理</Marker></h2>
       <p>お問い合わせ情報は、対応に必要な範囲で取り扱います。フォームには、個人の医療情報、第三者の機密情報など、お問い合わせに不要な情報を入力しないでください。</p>
       <h2><Marker>情報に関するお問い合わせ</Marker></h2>
